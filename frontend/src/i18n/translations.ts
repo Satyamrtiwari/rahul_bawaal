@@ -9,8 +9,8 @@ export const TRANSLATIONS = {
     tabSubmit: "तक्रार नोंदवा",
     tabTrack: "स्थिती पहा",
     loadingPortal: "पोर्टल लोड होत आहे...",
-    backendOfflineTitle: "सर्व्हर बंद आहे",
-    backendOfflineDesc: "FastAPI बॅकएंडशी संपर्क साधता आला नाही. कृपया पोर्ट 8000 चालू असल्याची खात्री करा.",
+    backendOfflineTitle: "सर्व्हर तात्पुरता बंद आहे",
+    backendOfflineDesc: "सध्या सर्व्हरशी संपर्क होऊ शकला नाही. कृपया काही सेकंदांनंतर पुन्हा प्रयत्न करा.",
     retryBtn: "पुन्हा प्रयत्न करा",
     footerVerified: "प्रमाणित नागरी जनसंवाद पोर्टल • इचलकरंजी",
 
@@ -96,8 +96,8 @@ export const TRANSLATIONS = {
     tabSubmit: "File Complaint",
     tabTrack: "Track Status",
     loadingPortal: "Loading portal...",
-    backendOfflineTitle: "Backend Offline",
-    backendOfflineDesc: "Unable to reach the FastAPI backend. Please verify it is running on port 8000.",
+    backendOfflineTitle: "Server Offline",
+    backendOfflineDesc: "The server is currently unavailable or waking up. Please try again in a few seconds.",
     retryBtn: "Retry Connection",
     footerVerified: "Verified Civic Grievance Portal • Ichalkaranji",
 
