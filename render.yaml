@@ -25,7 +25,7 @@ services:
       - key: ADMIN_USERNAME
         value: admin
       - key: ADMIN_PASSWORD
-        sync: false
+        value: "admin 123"
       - key: ADMIN_FULL_NAME
         value: Office Admin
       - key: JWT_SECRET_KEY
@@ -33,6 +33,6 @@ services:
       - key: JWT_EXPIRE_MINUTES
         value: "720"
       - key: CORS_ORIGINS
-        sync: false
+        value: "https://rahul-bawaal.vercel.app"
       - key: GOOGLE_SHEETS_ENABLED
         value: "false"
