@@ -10,7 +10,12 @@ import type {
   MetaResponse,
 } from "../types/portal";
 
-const API_BASE = (import.meta.env.VITE_API_BASE_URL ?? "").replace(/\/+$/, "");
+const PROD_API_FALLBACK = "https://aaple-rahul-saheb-api.onrender.com";
+
+const API_BASE = (
+  import.meta.env.VITE_API_BASE_URL ||
+  (import.meta.env.PROD ? PROD_API_FALLBACK : "")
+).replace(/\/+$/, "");
 
 export function resolveAssetUrl(path: string | null): string | null {
   if (!path) return null;
