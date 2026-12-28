@@ -34,7 +34,17 @@ from app.services.ticket_service import generate_next_ticket_id
 router = APIRouter(tags=["Public Portal"])
 
 
-@router.get("/health")
+@router.api_route("/", methods=["GET", "HEAD"])
+def root_status():
+    return {
+        "status": "ok",
+        "service": settings.app_name,
+        "health": "/health",
+        "docs": "/docs",
+    }
+
+
+@router.api_route("/health", methods=["GET", "HEAD"])
 def health_check():
     return {
         "status": "ok",
